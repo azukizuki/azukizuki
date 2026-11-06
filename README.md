@@ -2,7 +2,7 @@
 //TODO 転職したので良い感じ文章を書く
 
 # お仕事依頼について
-- 転職したばっかなので当分受けません！
+- 開発案件など募集中です（副業稼働になります）（月当たりの稼働時間などは要相談）
 
 # Resume
 - 2018.4 ~ 2020.2 [CyberAgent株式会社](https://www.cyberagent.co.jp/)
@@ -34,7 +34,7 @@
     - Jenkinsを利用したUnityアプリの自動ビルドの仕組みの構築
       - CloudBuildに依存し１イテレーション１時間以上かかっていた動作確認フローを10分程度まで削減
   
-- 2020.4 ~ 現在　[Graffity株式会社](https://graffity.jp/)
+- 2020.4 ~ 2026.7　[Graffity株式会社](https://graffity.jp/)
   - クライアントサイドのリードエンジニアとして入社
     - [LeapTrigger(US版)](https://leaptrigger.com/jp)
     - [LeapTrigger(JP版)](https://leaptrigger.com/jp)
